@@ -1,0 +1,129 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    align-content: center;
+    font-size: 1.2rem;
+    color: #333;
+    background: #fff;
+    max-width: 50rem;
+    margin: 0 auto;
+}
+
+header {
+    margin: 0 auto;
+    width: 100%;
+    max-width: 40rem;
+    padding: 10px;
+}
+
+h1 {
+    margin: 1rem;
+    color: navy;
+    text-align: center;
+    /* padding: 10px; */
+    font-size: 2rem;
+}
+
+form {
+    /* margin: 0 auto; */
+    width: 100%;
+    max-width: 45rem;
+    margin: 0 auto;
+    padding: 15px;
+    border: 1px solid rgb(0, 0, 0);
+    border-radius: 10px;
+    background-color: #eee;
+    display: grid;
+}
+
+fieldset {
+    display: grid;
+    gap: 0.5rem;
+    border: 1px solid rgb(0, 0, 0/ 0.2);
+    padding: 1rem;
+    margin: 0.7rem;
+}
+
+legend {
+    color: navy;
+    padding: 5px;
+    font-size: 1.3rem;
+}
+
+label {
+    text-align: right;
+    padding-right: 1rem;
+}
+
+input,
+select,
+textarea {
+    padding: 0.5rem;
+    font-size: 1.1rem;
+    width: 100%;
+}
+
+input[type="checkbox"] {
+    width: 22px;
+    height: 22px;
+    vertical-align: bottom;
+}
+
+button {
+    width: 10rem;
+    height: auto;
+    margin: 0 auto;
+    background-color: navy;
+    border-radius: 10px;
+    border: none;
+    color: white;
+    font-weight: 700;
+    font-size: 1.2rem;
+    padding: 0.8rem;
+    cursor: pointer;
+}
+
+button:hover,
+button:focus-visible {
+    background-color: darkgreen;
+}
+
+footer {
+    padding: 1rem;
+    margin: 1rem auto;
+    text-align: center;
+    width: 100%;
+    color: #777;
+    border-top: 1px solid #ccc;
+}
+
+.form-item {
+    display: grid;
+    /* justify-content: center; */
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.label-wide {
+    grid-template-columns: auto auto;
+    margin: .5rem auto;
+    justify-items: center;
+    /* width: fit-content; */
+}
+
+.label-narrow {
+    grid-template-columns: 1fr 2fr;
+}
+
+.label-wide label {
+    text-align: center;
+}
+
+.form-item textarea {
+    width: 100%;
+}

@@ -1,0 +1,99 @@
+*,
+*::before,
+::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* body {
+    max-width: 50rem;
+    margin: 4rem;
+    box-sizing: border-box;
+    display: grid;
+    align-items: center;
+    justify-content: center;
+} */
+
+body {
+    background-color: #fff;
+}
+
+main {
+    width: 40rem;
+    margin: 0 auto;
+    /* padding: 2rem; */
+    background-color: #d3d3d3
+        /* margin-top: 5rem; */
+}
+
+h1 {
+    background-color: #fff;
+    text-align: center;
+    padding: 20px 0 10px 0;
+}
+
+fieldset {
+    padding: 30px;
+    margin: 0 auto;
+    margin-bottom: 20px 20px 0 20px;
+}
+
+input,
+select,
+textarea {
+    display: grid;
+    font-size: 1.2em;
+    margin: 5px 0;
+    width: 35rem;
+    padding: 5px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: 1.5px solid black;
+}
+
+span {
+    color: navy;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+p {
+    background-color: black;
+    color: white;
+    margin: 10px 50px;
+    padding: 5px;
+    /* font-size: 1.3em; */
+    width: 20rem;
+}
+
+textarea {
+    max-width: 100%;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    border: 1px dashed;
+    border-radius: 5px;
+    background-color: navy;
+    color: #fff;
+    font-size: 18px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+button:hover,
+button:focus-visible {
+    background-color: rgb(4, 4, 48);
+}
+
+/* label,
+input,
+select,
+textarea {
+    margin: 0 auto;
+} */
