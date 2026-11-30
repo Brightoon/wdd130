@@ -45,10 +45,25 @@ footer {
     margin: 0 auto;
 }
 
+/* Added for the sake of the contact page */
+footer {
+    padding-top: 10px;
+    margin-top: 20px;
+}
+
+/* ---------------------------- */
+
 h1,
 h2 {
     font-family: var(--heading-font);
     color: var(--primary-color);
+}
+
+.location {
+    position: inherit;
+    background-color: #fff;
+    color: black;
+    padding: 5px;
 }
 
 nav,
@@ -162,7 +177,7 @@ section p {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 20px;
-    padding: 15px;
+    padding: 15px 0 20px 0;
     justify-items: center;
     align-items: center;
 }
@@ -202,22 +217,23 @@ footer .socialmedia {
     margin-right: 25px;
 }
 
+.large {
+    text-decoration: none;
+    font-size: 30px;
+}
+
 .contact {
     text-align: center;
     font-size: 15px;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    padding: 10px;
-}
-
-#large {
-    font-size: 30px;
+    padding: 0 0 30px;
 }
 
 .grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 20px;
-    padding-bottom: 15px;
+    padding-bottom: 26px;
     align-items: center;
 }
 
