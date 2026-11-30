@@ -61,7 +61,7 @@ h2 {
 
 .location {
     position: inherit;
-    background-color: #fff;
+    background-color: var(--primary-color);
     color: black;
     padding: 5px;
 }
