@@ -46,10 +46,10 @@ footer {
 }
 
 /* Added for the sake of the contact page */
-footer {
+/* footer {
     padding-top: 10px;
     margin-top: 20px;
-}
+} */
 
 /* ---------------------------- */
 
@@ -61,7 +61,7 @@ h2 {
 
 .location {
     position: inherit;
-    background-color: var(--primary-color);
+    background-color: #fff;
     color: black;
     padding: 5px;
 }
