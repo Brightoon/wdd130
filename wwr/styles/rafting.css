@@ -413,7 +413,6 @@ form .checkbox {
 
 .together {
     background-color: var(--accent2-color);
-    width: rem;
     height: 20rem;
     width: 30rem;
     text-align: justify;
@@ -454,6 +453,7 @@ form .checkbox {
 
 .part-3 img {
     width: 100%;
+    border-radius: 10px;
 }
 
 .part-3 h3 {
