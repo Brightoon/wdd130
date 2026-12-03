@@ -54,9 +54,15 @@ footer {
 /* ---------------------------- */
 
 h1,
-h2 {
+.history-1,
+.adventure-1 {
     font-family: var(--heading-font);
     color: var(--primary-color);
+}
+
+h2,
+h3 {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
 }
 
 .location {
@@ -88,7 +94,8 @@ nav a {
     height: auto;
 }
 
-h1 {
+#company,
+.action {
     position: absolute;
     top: 20px;
     width: 100%;
@@ -98,6 +105,41 @@ h1 {
     background-color: var(--accent1-color);
     color: #fff;
 }
+
+.action {
+    top: 100px;
+    padding: 40px;
+    font-size: larger;
+}
+
+#river-text,
+.action p {
+    font-style: italic;
+    font-weight: 100;
+    /* margin-top: 10px; */
+    /* padding-top: 10px; */
+}
+
+/* .action p {
+    font-style: italic;
+} */
+
+.action a {
+    color: var(--secondary-color);
+    font-size: 15px;
+}
+
+.action button {
+    padding: 5px;
+    margin: 10px;
+    border: 1px solid;
+    border-radius: 15px;
+}
+
+/* .action > button:hover {
+    background-color: var(--secondary-color);
+    color: white;
+} */
 
 .hero article {
     position: absolute;
@@ -120,7 +162,8 @@ h1 {
     padding: 20px 10px;
 }
 
-section h2 {
+section .adventure-1,
+section .history-1 {
     width: 100%;
     background-color: var(--accent1-color);
     text-align: center;
@@ -327,4 +370,299 @@ form .checkbox {
 .checkbox label {
     width: auto;
 
+}
+
+/* index.html stylings */
+
+.part-1 {
+    display: grid;
+}
+
+.part-2 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    align-items: center;
+    margin-top: 1.5rem;
+    margin-bottom: 1 rem;
+    /* margin: 0 auto; */
+    /* width: 100%; */
+}
+
+.part-2 img {
+    width: 30rem;
+    height: auto;
+}
+
+.part-2 aside {
+    width: 20rem;
+    padding: 10px;
+}
+
+.together {
+    background-color: var(--accent2-color);
+    width: rem;
+    height: 20rem;
+    width: 30rem;
+    text-align: justify;
+    /* position: relative; */
+    grid-column: 1/2;
+    grid-row: 1/2;
+}
+
+#skill {
+    /* font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif; */
+    font-size: 19px;
+    /* text-wrap: inherit; */
+    text-align: center;
+    padding: 15px 0 15px 0;
+}
+
+.together p {
+    line-height: 1.5;
+    text-align: justify;
+    hyphens: auto;
+    padding: 5px;
+    word-spacing: normal;
+    /* margin-bottom: 1.5em; */
+}
+
+.part-3 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    justify-items: center;
+    align-items: center;
+}
+
+.part-3 h2 {
+    grid-column: 1/3;
+    margin-top: 25px;
+}
+
+.part-3 img {
+    width: 100%;
+}
+
+.part-3 h3 {
+    /* width: 100%; */
+    text-align: center;
+    margin-top: 10px;
+    /* padding: 5px; */
+}
+
+.part-3 p {
+    text-align: justify;
+    padding: 20px;
+    padding-top: 7px;
+    line-height: 1.3;
+    font-size: 16px;
+}
+
+.small {
+    background-color: var(--accent2-color);
+    padding: 5px;
+    padding-bottom: 20px;
+    margin-bottom: 30px;
+    margin-top: 30px;
+}
+
+.small h2 {
+    text-align: center;
+    padding-top: 10px;
+}
+
+.small p {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 18px;
+}
+
+/* .small form {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+} */
+
+.subscribe {
+    width: 200px;
+    height: auto;
+    margin: 0 auto;
+}
+
+.subscribe button {
+    border: 1px solid black;
+    border-radius: 10px;
+    padding: 10px;
+    margin-top: 20px;
+    cursor: pointer;
+    background-color: var(--accent1-color);
+    color: var(--primary-color);
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.input {
+    display: flex;
+    padding: 0 30px 0 30px;
+    justify-content: flex-start;
+    align-items: flex-end;
+    gap: 10px;
+    /* margin: 0 auto; */
+}
+
+.input-1 {
+    padding: 7px 0;
+    /* gap: 10px; */
+    margin: 0 auto;
+    margin-bottom: 2px;
+}
+
+.input label {
+    width: 40px;
+    height: auto;
+    font-size: 1.2em;
+}
+
+.input-1 input {
+    width: 250px;
+    height: 30px;
+    padding: 5px;
+    font-size: 1.1em;
+}
+
+/* trips.html styling */
+.trips {
+    background-color: var(--accent1-color);
+    padding: 6rem 8rem 6rem 8rem;
+    text-align: center;
+    line-height: 2;
+}
+
+.trips p {
+    color: var(--primary-color);
+    font-style: italic;
+    font-size: 1.2em;
+}
+
+.help {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 5px;
+}
+
+.contact-3 {
+    border: 1px solid black;
+    border-radius: 15px;
+    padding: 10px 7px;
+    background-color: var(--accent1-color);
+}
+
+.contact-3 a {
+    color: var(--primary-color);
+    font-size: 1em;
+    padding: 5px;
+}
+
+/* .explore {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+} */
+
+.explore h1 {
+    /* display: grid;
+    grid-column: 1/3; */
+    text-align: center;
+    color: var(--accent1-color);
+}
+
+.explore .aside {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin: 10px;
+}
+
+.explore aside {
+    border: 0.1px solid black;
+    border-radius: 15px;
+    width: 250px;
+    height: 320px;
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+    padding: 0;
+}
+
+.aside img {
+    width: 100%;
+    object-fit: cover;
+    display: block;
+    border-radius: 15px;
+}
+
+.aside h2 {
+    font-size: 1.3em;
+    text-align: center;
+    margin: 5px 0 10px 0;
+}
+
+.aside p {
+    font-size: 1em;
+    text-align: left;
+
+    line-height: 1.2;
+    padding: 0 15px 0 15px;
+    margin-top: 10px;
+}
+
+section .table {
+    /* background-color: var(--accent2-color); */
+    margin: 50px 10px 30px 10px;
+}
+
+*/ section .compare {
+    color: #264653;
+    margin-top: 40px;
+    /* padding-top: 10px; */
+}
+
+section table {
+    border: 1px solid black;
+    border-collapse: collapse;
+    letter-spacing: 0.5px;
+    word-spacing: 1px;
+    margin: 10px 0 5px 0;
+}
+
+section th,
+section td {
+    border: 1px solid black;
+    padding: 5px;
+    margin: 0 auto;
+    align-content: center;
+}
+
+section .ready {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 30px 0 30px 0;
+    background-color: var(--accent2-color);
+    padding: 20px;
+}
+
+.ready a {
+    border: 1px solid black;
+    /* border-color: #eee; */
+    border-radius: 10px;
+    color: var(--primary-color);
+    background-color: var(--accent1-color);
+    font-size: 15px;
+    padding: 10px 7px;
 }
